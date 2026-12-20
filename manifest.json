@@ -1,0 +1,8 @@
+{
+	"id": "my-plugin",
+	"name": "My Plugin",
+	"description": "Adds something useful to Discord.",
+	"authors": [{ "name": "MorbidMeta", "id": "366436594162597889" }],
+	"version": "1.0.0",
+	"icon": "icon.png"
+}
