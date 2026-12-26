@@ -1,8 +1,8 @@
 {
-	"id": "my-plugin",
-	"name": "My Plugin",
-	"description": "Adds something useful to Discord.",
+	"id": "morbidmeta.monika",
+	"name": "New Moon Monika",
+	"description": "Pitch black darkness with shades of purple.",
 	"authors": [{ "name": "MorbidMeta", "id": "366436594162597889" }],
 	"version": "1.0.0",
-	"icon": "icon.png"
+	"icon": "assets/icon.png"
 }
